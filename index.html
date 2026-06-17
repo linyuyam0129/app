@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>屏東三天兩夜行程規劃</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Pingtung Travel Planner</p>
+        <h1>屏東三天兩夜行程規劃</h1>
+        <p class="hero-text">
+          幫你快速挑出適合的屏東玩法：海景放鬆、親子慢遊、文青美食，
+          依照旅遊主題、旅遊節奏與住宿偏好，立即看到不同版本的三天兩夜安排。
+        </p>
+      </header>
+
+      <main class="layout">
+        <section class="panel controls-panel">
+          <div class="panel-title">
+            <h2>選擇你的旅遊偏好</h2>
+            <p>切換不同條件，右側會自動更新推薦行程。</p>
+          </div>
+
+          <div class="control-group">
+            <label for="themeSelect">旅遊主題</label>
+            <select id="themeSelect"></select>
+          </div>
+
+          <div class="control-group">
+            <label for="paceSelect">旅遊節奏</label>
+            <select id="paceSelect"></select>
+          </div>
+
+          <div class="control-group">
+            <label for="staySelect">住宿偏好</label>
+            <select id="staySelect"></select>
+          </div>
+
+          <div class="summary-card" id="summaryCard"></div>
+        </section>
+
+        <section class="panel result-panel">
+          <div class="panel-title result-header">
+            <div>
+              <h2 id="planTitle">推薦行程</h2>
+              <p id="planSubtitle">請在左側選擇偏好。</p>
+            </div>
+            <div class="budget-box" id="budgetBox"></div>
+          </div>
+
+          <div class="highlights" id="highlights"></div>
+          <div class="itinerary" id="itinerary"></div>
+          <div class="tips" id="tips"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
